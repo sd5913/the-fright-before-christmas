@@ -15,6 +15,10 @@ Simple point and click game where you fight waves of enemies. You have three cha
 
 After dying, you can input your name and send your score to the leaderboard, available at [tfbc.darketomaly.com/leaderboard/](https://tfbc.darketomaly.com/leaderboard/)
 
+## AI usage
+
+AI was used mainly on the website frontend.
+
 ## Third party assets (some asset sources are no longer available)
 
 - Mandy (unavailable): https://sketchfab.com/3d-models/mandy-billy-mandy-d95250e1beb14060a00eea0fddb70f5
